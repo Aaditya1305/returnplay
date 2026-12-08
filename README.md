@@ -2,6 +2,8 @@
 
 أداة ويب تعمل **بدون إنترنت وبدون خادم** تساعد المدرب لما يكون عنده لاعب مصاب (أو تقرير طبي فيه مشكلة عضلات/مفاصل) على توليد **مسودة برنامج تدريبي تأهيلي** مدعومة برسوم توضيحية وفيديوهات شرح لكل تمرين، وتتابع اللاعب من أول إصابة لحد الرجوع للملاعب.
 
+> **English summary:** ReturnPlay is a free, offline-first web app (PWA) that helps coaches generate draft rehabilitation programs for injured athletes — with exercise illustrations and videos, readiness tests, and return-to-play tracking. No server, no internet required; all data stays on the device. Arabic-first, built for Arabic-speaking coaches.
+
 ## التشغيل
 
 افتح ملف `index.html` بالمتصفح مباشرة (دبل كليك) — أو استخدمها أونلاين من الاستضافة. كل البيانات تُحفظ محليًا في متصفح الجهاز (localStorage) ولا شيء يُرفع لأي مكان.
@@ -60,3 +62,7 @@
 ## حدود الأداة
 
 هذه أداة مساعدة لتوليد مسودات برامج واختبارات إرشادية فقط. القرار بالتمارين والجرعات والعودة للملاعب يبقى للطبيب وأخصائي العلاج الطبيعي/التأهيل. الفيديوهات تُفتح من يوتيوب (تحتاج إنترنت) — باقي الأداة تعمل أوفلاين بالكامل.
+
+## الرخصة
+
+هذا المشروع مرخّص تحت رخصة MIT — انظر ملف [LICENSE](LICENSE).
